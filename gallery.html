@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="initial-scale=1, width=device-width">
+
+  <title>Nihonga Gallery</title>
+
+  <link rel="stylesheet" href="./css/gallery.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap">
+
+  <link rel="stylesheet" href="https://unpkg.com/tippy.js@6/dist/tippy.css">
+</head>
+
+<body>
+
+
+  <button class="sidebar-toggle" id="sidebarToggle" aria-label="Open menu">☰</button>
+
+  <nav class="sidebar-menu" id="sidebarMenu">
+    <button class="sidebar-close" id="sidebarClose" aria-label="Close menu">×</button>
+    <div class="sidebar-title">Menu</div>
+    <a href="index.html" class="sidebar-link">Home</a>
+    <a href="gallery.html" class="sidebar-link">Gallery</a>
+    <a href="materials.html" class="sidebar-link">Materials</a>
+    <a href="history.html" class="sidebar-link">History</a>
+  </nav>
+
+  <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+  <div class="gallery">
+
+    <div class="gallery-child"></div>
+
+    <div class="gallery2">Gallery</div>
+
+    <div class="gallery-preview">
+      <img id="main-painting-preview" src="./paintings/Taikan_1.jpg" alt="Painting preview" />
+    </div>
+
+    <div class="painting-list left-list">
+
+      <span
+        class="painting-name"
+        data-title="Kutsugen"
+        data-artist="Yokoyama Taikan"
+        data-image="./paintings/Taikan_1.jpg"
+      >
+        Kutsugen - Yokoyama Taikan
+      </span>
+
+      <span
+        class="painting-name"
+        data-title="Fallen Leaves"
+        data-artist="Yokoyama Taikan"
+        data-image="./paintings/Yokoyama_Taikan_-_Autumn_Leaves.jpg"
+      >
+        Fallen Leaves - Yokoyama Taikan
+      </span>
+
+      <span
+        class="painting-name"
+        data-title="Distant Landscape"
+        data-artist="Yokoyama Taikan"
+        data-image="./paintings/Photographic_reproduction_of_Distant_Landscape_by_Yokoyama_Taikan,_Honolulu_Museum_of_Art.jpg"
+      >
+        Distant Landscape - Yokoyama Taikan
+      </span>
+
+      <span
+        class="painting-name"
+        data-title="Waves in Moonlight"
+        data-artist="Yokoyama Taikan"
+        data-image="./paintings/Waves_in_Moonlight_by_Yokoyama_Taikan.jpg"
+      >
+        Waves in Moonlight - Yokoyama Taikan
+      </span>
+
+      <span
+        class="painting-name"
+        data-title="Selflessness"
+        data-artist="Yokoyama Taikan"
+        data-image="./paintings/Yokoyama_Taikan_-_Selflessness.jpg"
+      >
+        Selflessness - Yokoyama Taikan
+      </span>
+
+      <span
+        class="painting-name"
+        data-title="Deer"
+        data-artist="Hishida Shunsō"
+        data-image="./paintings/Deer_by_Hishida_Shunso.jpg"
+      >
+        Deer - Hishida Shunsō
+      </span>
+
+      <span
+        class="painting-name"
+        data-title="Cat and Plum Blossoms"
+        data-artist="Hishida Shunsō"
+        data-image="./paintings/Hishida_shunso_-_Cat_and_Plum_Blossoms_-_Google_Art_Project.jpg"
+      >
+        Cat and Plum Blossoms - Hishida Shunsō
+      </span>
+
+      <span
+        class="painting-name"
+        data-title="Hydrangeas"
+        data-artist="Hishida Shunsō"
+        data-image="./paintings/Hishida_shunso_-_Hydrangeas_-_Google_Art_Project.jpg"
+      >
+        Hydrangeas - Hishida Shunsō
+      </span>
+
+      <span
+        class="painting-name"
+        data-title="Black Cat"
+        data-artist="Hishida Shunsō"
+        data-image="./paintings/Kuroki_Neko_by_Hishida_Shunso.jpg"
+      >
+        Black Cat - Hishida Shunsō
+      </span>
+
+      <span
+        class="painting-name"
+        data-title="Spotted Cat"
+        data-artist="Takeuchi Seihō"
+        data-image="./paintings/Madaraneko-by-Takeuchi-Seiho-(1924)_detail.jpg"
+      >
+        Spotted Cat - Takeuchi Seihō
+      </span>
+
+    </div>
+
+    <div class="painting-list right-list">
+
+      <span
+        class="painting-name"
+        data-title="Suez Landscape"
+        data-artist="Takeuchi Seihō"
+        data-image="./paintings/Seiho_Takeuchi_-_Suez_Landscape.jpg"
+      >
+        Suez Landscape - Takeuchi Seihō
+      </span>
+
+      <span
+        class="painting-name"
+        data-title="After a Shower"
+        data-artist="Takeuchi Seihō"
+        data-image="./paintings/Takeuchi_Seiho_-_After_a_Shower_-_Google_Art_Project.jpg"
+      >
+        After a Shower - Takeuchi Seihō
+      </span>
+
+      <span
+        class="painting-name"
+        data-title="Jo-no-mai"
+        data-artist="Uemura Shōen"
+        data-image="./paintings/Jo-no-mai_by_Uemura_Shoen.jpg"
+      >
+        Jo-no-mai - Uemura Shōen
+      </span>
+
+      <span
+        class="painting-name"
+        data-title="Firefly"
+        data-artist="Uemura Shōen"
+        data-image="./paintings/Shoen_Uemura_-_Firefly.jpg"
+      >
+        Firefly - Uemura Shōen
+      </span>
+
+      <span
+        class="painting-name"
+        data-title="Snow"
+        data-artist="Uemura Shōen"
+        data-image="./paintings/Snow_by_Uemura_Shoen_(Shohaku_Art_Museum).jpg"
+      >
+        Snow - Uemura Shōen
+      </span>
+
+      <span
+        class="painting-name"
+        data-title="Dancing"
+        data-artist="Uemura Shōen"
+        data-image="./paintings/Uemura-Dancing-1914.jpg"
+      >
+        Dancing - Uemura Shōen
+      </span>
+
+      <span
+        class="painting-name"
+        data-title="Bijinga"
+        data-artist="Uemura Shōen"
+        data-image="./paintings/Uemura_Shōen_(1875–1949)_Bijinga._Style,_Nihonga.jpg"
+      >
+        Bijinga - Uemura Shōen
+      </span>
+
+      <span
+        class="painting-name"
+        data-title="Flower Basket"
+        data-artist="Uemura Shōen"
+        data-image="./paintings/Uemura_Shōen_-_Flower_Basket.jpg"
+      >
+        Flower Basket - Uemura Shōen
+      </span>
+
+      <span
+        class="painting-name"
+        data-title="Yang Guifei"
+        data-artist="Uemura Shōen"
+        data-image="./paintings/Yang_Guifei_by_Uemura_Shoen_(Shohaku_Art_Museum).jpg"
+      >
+        Yang Guifei - Uemura Shōen
+      </span>
+
+    </div>
+
+  </div>
+
+
+  <script src="https://unpkg.com/@popperjs/core@2"></script>
+  <script src="https://unpkg.com/tippy.js@6"></script>
+  <script src="./js/gallery-hover.js"></script>
+  <script>
+    // Sidebar logic (copied from scaleMaterials.js)
+    const sidebarToggle = document.getElementById("sidebarToggle");
+    const sidebarClose = document.getElementById("sidebarClose");
+    const sidebarMenu = document.getElementById("sidebarMenu");
+    const sidebarOverlay = document.getElementById("sidebarOverlay");
+    function openSidebar() {
+      sidebarMenu.classList.add("is-open");
+      sidebarOverlay.classList.add("is-open");
+    }
+    function closeSidebar() {
+      sidebarMenu.classList.remove("is-open");
+      sidebarOverlay.classList.remove("is-open");
+    }
+    if (sidebarToggle && sidebarClose && sidebarMenu && sidebarOverlay) {
+      sidebarToggle.addEventListener("click", openSidebar);
+      sidebarClose.addEventListener("click", closeSidebar);
+      sidebarOverlay.addEventListener("click", closeSidebar);
+    }
+  </script>
+
+</body>
+</html>
